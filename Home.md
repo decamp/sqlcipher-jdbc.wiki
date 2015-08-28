@@ -2,4 +2,4 @@ Hello,could you upload a JAR file?I need it so much,help me,please.
 
 decamp: I added a jar to the artifact directory.
 
-reply decamp: I mean, I need sqlcipher-jdbc.jar, I compiled these code and I got many errors.
+reply decamp: I test this jar,but it just works in mac. my server is linux,could you give me a jar make it can works in liunx and win? think you.
